@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="umap_err_canceled">A feladatot törölték</string>
+    <string name="umap_err_delete">Törlés sikertelen</string>
+    <string name="umap_err_dispatch">Feladat ütemezési hiba</string>
+    <string name="umap_err_file_bak">A biztonsági mentés sikertelen</string>
+    <string name="umap_err_file_damaged">A fájl sérült</string>
+    <string name="umap_err_file_no_enough_space">Nem elegendő szabad tárhely</string>
+    <string name="umap_err_file_not_exists">Fájl nem létezik</string>
+    <string name="umap_err_file_parse">A fájl elemzése sikertelen</string>
+    <string name="umap_err_file_sys_un_mounted">A fájlrendszer nincs csatlakoztatva</string>
+    <string name="umap_err_file_zip">Fájl dekompressziós hiba</string>
+    <string name="umap_err_ftp_connect_fail">FTP kapcsolat sikertelen</string>
+    <string name="umap_err_ftp_download">FTP letöltés sikertelen</string>
+    <string name="umap_err_ftp_not_connect">FTP nem csatlakozik</string>
+    <string name="umap_err_ftp_upload">FTP feltöltés sikertelen</string>
+    <string name="umap_err_no_permission">Nincsenek jogosultságok</string>
+    <string name="umap_err_operate_not_support">A feladat nem támogatja az aktuális műveletet</string>
+    <string name="umap_err_param">Paraméter hiba</string>
+    <string name="umap_err_set_map">Sikertelen térkép beállítása</string>
+    <string name="umap_err_switch_pallet">Convert Size Tray sikertelen</string>
+    <string name="umap_err_tcp">TCP hiba</string>
+    <string name="umap_err_tcp_not_connect">TCP nem csatlakozott</string>
+    <string name="umap_err_tcp_timeout">TCP-kérés időkorlátja</string>
+    <string name="umap_err_timeout">Feladat időtúllépés</string>
+    <string name="umap_err_unknow">Ismeretlen hiba</string>
+    <string name="umap_err_upgrade">Nem sikerült frissíteni a térképet</string>
+    <string name="umap_err_write_u_map">Sikertelenül írt térképfájl</string>
+</resources>

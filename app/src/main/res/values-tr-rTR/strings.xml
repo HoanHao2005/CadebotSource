@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="umap_err_canceled">Görev iptal edildi</string>
+    <string name="umap_err_delete">Silme işlemi başarısız</string>
+    <string name="umap_err_dispatch">Görev zamanlama hatası</string>
+    <string name="umap_err_file_bak">Yedekleme başarısız oldu</string>
+    <string name="umap_err_file_damaged">Dosya bozuk</string>
+    <string name="umap_err_file_no_enough_space">Yetersiz depolama boş alanı</string>
+    <string name="umap_err_file_not_exists">Dosya mevcut değil</string>
+    <string name="umap_err_file_parse">Dosya ayrıştırma başarısız oldu</string>
+    <string name="umap_err_file_sys_un_mounted">Dosya sistemi takılı değil</string>
+    <string name="umap_err_file_zip">Dosya sıkıştırma hatası</string>
+    <string name="umap_err_ftp_connect_fail">FTP bağlantısı başarısız oldu</string>
+    <string name="umap_err_ftp_download">FTP İndirme Başarısız</string>
+    <string name="umap_err_ftp_not_connect">FTP bağlı değil</string>
+    <string name="umap_err_ftp_upload">FTP Yükleme Başarısız</string>
+    <string name="umap_err_no_permission">Ayrıcalık yok</string>
+    <string name="umap_err_operate_not_support">Görev mevcut işlemi desteklemiyor</string>
+    <string name="umap_err_param">Parametre hatası</string>
+    <string name="umap_err_set_map">Harita ayarlanamadı</string>
+    <string name="umap_err_switch_pallet">Dönüştürme Boyutu Tepsisi Başarısız</string>
+    <string name="umap_err_tcp">TCP Hatası</string>
+    <string name="umap_err_tcp_not_connect">TCP bağlı değil</string>
+    <string name="umap_err_tcp_timeout">TCP istek zaman aşımı</string>
+    <string name="umap_err_timeout">Görev Zaman Aşımı</string>
+    <string name="umap_err_unknow">Bilinmeyen hata</string>
+    <string name="umap_err_upgrade">Harita yükseltilemedi</string>
+    <string name="umap_err_write_u_map">Harita dosyası yazılamadı</string>
+</resources>

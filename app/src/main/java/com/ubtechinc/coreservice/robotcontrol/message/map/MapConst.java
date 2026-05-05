@@ -1,0 +1,80 @@
+package com.ubtechinc.coreservice.robotcontrol.message.map;
+
+import com.ubtechinc.coreservice.robotcontrol.data.RobotConst;
+import kotlin.Metadata;
+
+/* JADX INFO: compiled from: MapConst.kt */
+/* JADX INFO: loaded from: classes.dex */
+@Metadata(d1 = {"\u0000\u001c\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0007\n\u0002\u0010\t\n\u0002\b;\bÆ\u0002\u0018\u00002\u00020\u0001B\u0007\b\u0002¢\u0006\u0002\u0010\u0002R\u000e\u0010\u0003\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0005\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\fX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\u001f\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010!\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010\"\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010#\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010$\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010&\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010'\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010(\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010)\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010*\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010+\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010,\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010-\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010.\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010/\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u00100\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u00101\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u00102\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u00103\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u00104\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u00105\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u00106\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u00107\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u00108\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u00109\u001a\u00020\fX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010:\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010;\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010<\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010=\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010>\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010?\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010@\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010A\u001a\u00020\fX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010B\u001a\u00020\fX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010C\u001a\u00020\fX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010D\u001a\u00020\fX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010E\u001a\u00020\fX\u0086T¢\u0006\u0002\n\u0000R\u000e\u0010F\u001a\u00020\u0004X\u0086T¢\u0006\u0002\n\u0000¨\u0006G"}, d2 = {"Lcom/ubtechinc/coreservice/robotcontrol/message/map/MapConst;", RobotConst.EMPTY_STR, "()V", "BUILD_CANCEL", RobotConst.EMPTY_STR, "BUILD_FAILD", "BUILD_SUCCESS", "BUILD_TIMEOUT", "CHASSIS_MOVE_CANCEL", "CHASSIS_MOVE_FAILD", "CHASSIS_MOVE_SUCCESS", "DEFAULT_TIMEOUT", RobotConst.EMPTY_STR, "DOWN_CHARGE_ING", "DOWN_CHARGE_SUCCESS", "MODE_STOP_NORMAL", "MODE_STOP_NOT_SAVE", "MODE_STOP_SAVE_QRCODE", "MULTI_NAV_AVOIDING", "MULTI_NAV_CONTINUE", "MULTI_NAV_FAIL", "MULTI_NAV_SCHEDULE_FAIL", "NAVIGATION_TIMEOUT", "NAV_CANCEL", "NAV_CLIFF", "NAV_EMERGENCY", "NAV_EXIT_NARROW_CHANNEL", "NAV_FAILD_GET_POSE", "NAV_FAILD_INIT", "NAV_FAILED_LOCAL_PLANNER", "NAV_NO_PATH", "NAV_NO_PATH_CLEAR", "NAV_NO_PATH_DY", "NAV_NO_PATH_STATIC", "NAV_ON_DY_OBSTACLE", "NAV_ON_STATIC_OBSTACLE", "NAV_OUT_OF_MAP", "NAV_POSE_LOST", "NAV_START_ON_OBSTACLE", "NAV_STRIP", "NAV_SUCCESS", "NAV_TIMEOUT", "NAV_WAS_OCCUPIED", "REAL_CHASSIS_MOVING", "REAL_ERROR", "REAL_IDLE", "REAL_LOCATE_LOST", "REAL_MAP_BUILDING", "REAL_MAP_SETTING", "REAL_MAP_UNSET", "REAL_NAVGATING", "REAL_RELOCATING", "REAL_UNINIT", "REAL_WAIT_RELOCATE", "RELOCATE_CANCEL", "RELOCATE_FAILD", "RELOCATE_SUCCESS", "RELOCATE_TIMEOUT", "RESPONSE_FAIL", "RESPONSE_FAIL_CONFICT", "RESPONSE_FAIL_REQUEST", "RESPONSE_FAIL_UN_SUPPORT", "RESPONSE_START", "RESPONSE_SUCCESS", "RESPONSE_SUCCESS_0", "STOP_BUILD_NOT_SAVE_MAP_TIMEOUT", "STOP_BUILD_SAVE_MAP_TIMEOUT", "STOP_NAV_TO_TIMEOUT", "STOP_RELOCATE_TIMEOUT", "TIMEOUT", "USLAM_UN_RECEIVE", "robotcontrolsdk_release"}, k = 1, mv = {1, 6, 0}, xi = 48)
+public final class MapConst {
+    public static final int BUILD_CANCEL = 3001;
+    public static final int BUILD_FAILD = 3003;
+    public static final int BUILD_SUCCESS = 3000;
+    public static final int BUILD_TIMEOUT = 3002;
+    public static final int CHASSIS_MOVE_CANCEL = 5001;
+    public static final int CHASSIS_MOVE_FAILD = 5002;
+    public static final int CHASSIS_MOVE_SUCCESS = 5000;
+    public static final long DEFAULT_TIMEOUT = 5000;
+    public static final int DOWN_CHARGE_ING = 14011;
+    public static final int DOWN_CHARGE_SUCCESS = 14012;
+    public static final MapConst INSTANCE = new MapConst();
+    public static final int MODE_STOP_NORMAL = 1;
+    public static final int MODE_STOP_NOT_SAVE = 2;
+    public static final int MODE_STOP_SAVE_QRCODE = 3;
+    public static final int MULTI_NAV_AVOIDING = 16101;
+    public static final int MULTI_NAV_CONTINUE = 16102;
+    public static final int MULTI_NAV_FAIL = 16104;
+    public static final int MULTI_NAV_SCHEDULE_FAIL = 16103;
+    public static final long NAVIGATION_TIMEOUT = 2400000;
+    public static final int NAV_CANCEL = 6001;
+    public static final int NAV_CLIFF = 6012;
+    public static final int NAV_EMERGENCY = 6013;
+    public static final int NAV_EXIT_NARROW_CHANNEL = 6025;
+    public static final int NAV_FAILD_GET_POSE = 6003;
+    public static final int NAV_FAILD_INIT = 6002;
+    public static final int NAV_FAILED_LOCAL_PLANNER = 6011;
+    public static final int NAV_NO_PATH = 6101;
+    public static final int NAV_NO_PATH_CLEAR = 6100;
+    public static final int NAV_NO_PATH_DY = 6008;
+    public static final int NAV_NO_PATH_STATIC = 6006;
+    public static final int NAV_ON_DY_OBSTACLE = 6007;
+    public static final int NAV_ON_STATIC_OBSTACLE = 6005;
+    public static final int NAV_OUT_OF_MAP = 6004;
+    public static final int NAV_POSE_LOST = 6010;
+    public static final int NAV_START_ON_OBSTACLE = 6009;
+    public static final int NAV_STRIP = 6014;
+    public static final int NAV_SUCCESS = 6000;
+    public static final int NAV_TIMEOUT = 6015;
+    public static final int NAV_WAS_OCCUPIED = 6028;
+    public static final int REAL_CHASSIS_MOVING = 2008;
+    public static final int REAL_ERROR = 2010;
+    public static final int REAL_IDLE = 2006;
+    public static final int REAL_LOCATE_LOST = 2009;
+    public static final int REAL_MAP_BUILDING = 2001;
+    public static final int REAL_MAP_SETTING = 2003;
+    public static final int REAL_MAP_UNSET = 2002;
+    public static final int REAL_NAVGATING = 2007;
+    public static final int REAL_RELOCATING = 2005;
+    public static final int REAL_UNINIT = 2000;
+    public static final int REAL_WAIT_RELOCATE = 2004;
+    public static final int RELOCATE_CANCEL = 4002;
+    public static final int RELOCATE_FAILD = 4001;
+    public static final int RELOCATE_SUCCESS = 4000;
+    public static final long RELOCATE_TIMEOUT = 60000;
+    public static final int RESPONSE_FAIL = 1003;
+    public static final int RESPONSE_FAIL_CONFICT = 1004;
+    public static final int RESPONSE_FAIL_REQUEST = 1002;
+    public static final int RESPONSE_FAIL_UN_SUPPORT = 1005;
+    public static final int RESPONSE_START = 1001;
+    public static final int RESPONSE_SUCCESS = 1000;
+    public static final int RESPONSE_SUCCESS_0 = 0;
+    public static final long STOP_BUILD_NOT_SAVE_MAP_TIMEOUT = 5000;
+    public static final long STOP_BUILD_SAVE_MAP_TIMEOUT = 300000;
+    public static final long STOP_NAV_TO_TIMEOUT = 10000;
+    public static final long STOP_RELOCATE_TIMEOUT = 10000;
+    public static final long TIMEOUT = 120000;
+    public static final int USLAM_UN_RECEIVE = -9999999;
+
+    private MapConst() {
+    }
+}

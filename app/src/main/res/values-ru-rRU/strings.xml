@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="umap_err_canceled">Задание было отменено</string>
+    <string name="umap_err_delete">Не удалось удалить</string>
+    <string name="umap_err_dispatch">Сбой планирования задачи</string>
+    <string name="umap_err_file_bak">Не удалось выполнить резервное копирование</string>
+    <string name="umap_err_file_damaged">Файл поврежден</string>
+    <string name="umap_err_file_no_enough_space">Недостаточно свободного места в хранилище</string>
+    <string name="umap_err_file_not_exists">Файл не существует</string>
+    <string name="umap_err_file_parse">Не удалось разобрать файл</string>
+    <string name="umap_err_file_sys_un_mounted">Файловая система не смонтирована</string>
+    <string name="umap_err_file_zip">Сбой распаковки файла</string>
+    <string name="umap_err_ftp_connect_fail">Не удалось установить соединение с FTP</string>
+    <string name="umap_err_ftp_download">FTP Download Failed</string>
+    <string name="umap_err_ftp_not_connect">FTP не подключен</string>
+    <string name="umap_err_ftp_upload">FTP Upload Failed</string>
+    <string name="umap_err_no_permission">Нет привилегий</string>
+    <string name="umap_err_operate_not_support">Задание не поддерживает текущую операцию</string>
+    <string name="umap_err_param">Ошибка параметра</string>
+    <string name="umap_err_set_map">Не удалось установить карту</string>
+    <string name="umap_err_switch_pallet">Не удалось преобразовать размер лотка</string>
+    <string name="umap_err_tcp">Ошибка TCP</string>
+    <string name="umap_err_tcp_not_connect">TCP не подключен</string>
+    <string name="umap_err_tcp_timeout">Таймаут запроса TCP</string>
+    <string name="umap_err_timeout">Тайм-аут задачи</string>
+    <string name="umap_err_unknow">Неизвестная ошибка</string>
+    <string name="umap_err_upgrade">Не удалось обновить карту</string>
+    <string name="umap_err_write_u_map">Не удалось записать файл карты</string>
+</resources>

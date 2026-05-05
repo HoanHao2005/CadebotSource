@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="umap_err_canceled">Задачата е отменена</string>
+    <string name="umap_err_delete">Изтриването не бе успешно</string>
+    <string name="umap_err_dispatch">Неуспешно планиране на задачите</string>
+    <string name="umap_err_file_bak">Неуспешно архивиране</string>
+    <string name="umap_err_file_damaged">Файлът е повреден</string>
+    <string name="umap_err_file_no_enough_space">Недостатъчно свободно място за съхранение</string>
+    <string name="umap_err_file_not_exists">Файлът не съществува</string>
+    <string name="umap_err_file_parse">Разборът на файла не бе успешен</string>
+    <string name="umap_err_file_sys_un_mounted">Файловата система не е монтирана</string>
+    <string name="umap_err_file_zip">Грешка при декомпресиране на файл</string>
+    <string name="umap_err_ftp_connect_fail">FTP връзката е неуспешн</string>
+    <string name="umap_err_ftp_download">Неуспешно изтегляне на FTP</string>
+    <string name="umap_err_ftp_not_connect">FTP не е свързан</string>
+    <string name="umap_err_ftp_upload">Неуспешно качване на FTP</string>
+    <string name="umap_err_no_permission">Без привилегии</string>
+    <string name="umap_err_operate_not_support">Задачата не поддържа текуща операция</string>
+    <string name="umap_err_param">Грешка в параметъра</string>
+    <string name="umap_err_set_map">Неуспешно задаване на карта</string>
+    <string name="umap_err_switch_pallet">Неуспешно преобразуване на таблата с размери</string>
+    <string name="umap_err_tcp">TCP грешка</string>
+    <string name="umap_err_tcp_not_connect">TCP не е свързан</string>
+    <string name="umap_err_tcp_timeout">Изчакване на TCP заявка</string>
+    <string name="umap_err_timeout">Изчакване на задачата</string>
+    <string name="umap_err_unknow">Неизвестна грешка</string>
+    <string name="umap_err_upgrade">Неуспешно надграждане на картата</string>
+    <string name="umap_err_write_u_map">Неуспешно записване на файл с карта</string>
+</resources>

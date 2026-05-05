@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="umap_err_canceled">L\'attività è stata annullata</string>
+    <string name="umap_err_delete">Cancellazione fallita</string>
+    <string name="umap_err_dispatch">Errore di pianificazione dell\'attività</string>
+    <string name="umap_err_file_bak">Backup fallito</string>
+    <string name="umap_err_file_damaged">Il file è danneggiato</string>
+    <string name="umap_err_file_no_enough_space">Spazio libero insufficiente</string>
+    <string name="umap_err_file_not_exists">Il file non esiste</string>
+    <string name="umap_err_file_parse">L\'analisi del file non è riuscita</string>
+    <string name="umap_err_file_sys_un_mounted">File system non montato</string>
+    <string name="umap_err_file_zip">Decompressione del file fallita</string>
+    <string name="umap_err_ftp_connect_fail">Connessione FTP fallita</string>
+    <string name="umap_err_ftp_download">Download FTP fallito</string>
+    <string name="umap_err_ftp_not_connect">FTP non connesso</string>
+    <string name="umap_err_ftp_upload">Caricamento FTP fallito</string>
+    <string name="umap_err_no_permission">Nessun privilegio</string>
+    <string name="umap_err_operate_not_support">Il task non supporta l\'operazione corrente</string>
+    <string name="umap_err_param">Errore di parametro</string>
+    <string name="umap_err_set_map">Impossibile impostare la mappa</string>
+    <string name="umap_err_switch_pallet">Conversione del formato del vassoio non riuscita</string>
+    <string name="umap_err_tcp">Errore TCP</string>
+    <string name="umap_err_tcp_not_connect">TCP non connesso</string>
+    <string name="umap_err_tcp_timeout">Timeout richiesta TCP</string>
+    <string name="umap_err_timeout">Timeout dell\'attività</string>
+    <string name="umap_err_unknow">Errore sconosciuto</string>
+    <string name="umap_err_upgrade">Impossibile aggiornare la mappa</string>
+    <string name="umap_err_write_u_map">Non è riuscita la scrittura del file di mappa</string>
+</resources>

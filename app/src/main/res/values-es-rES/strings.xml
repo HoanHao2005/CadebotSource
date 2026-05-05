@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="umap_err_canceled">Tarea cancelada</string>
+    <string name="umap_err_delete">Error al borrar</string>
+    <string name="umap_err_dispatch">Fallo en la programación de la tarea</string>
+    <string name="umap_err_file_bak">Fallo en la copia de seguridad</string>
+    <string name="umap_err_file_damaged">El archivo está dañado</string>
+    <string name="umap_err_file_no_enough_space">Espacio libre de almacenamiento insuficiente</string>
+    <string name="umap_err_file_not_exists">El archivo no existe</string>
+    <string name="umap_err_file_parse">Fallo en el análisis del archivo</string>
+    <string name="umap_err_file_sys_un_mounted">Sistema de archivos no montado</string>
+    <string name="umap_err_file_zip">Fallo de descompresión del archivo</string>
+    <string name="umap_err_ftp_connect_fail">Fallo en la conexión FTP</string>
+    <string name="umap_err_ftp_download">Fallo en la descarga FTP</string>
+    <string name="umap_err_ftp_not_connect">FTP no conectado</string>
+    <string name="umap_err_ftp_upload">FTP Upload Failed</string>
+    <string name="umap_err_no_permission">No hay privilegios</string>
+    <string name="umap_err_operate_not_support">La tarea no admite la operación actual</string>
+    <string name="umap_err_param">Error de parámetro</string>
+    <string name="umap_err_set_map">Error al configurar el mapa</string>
+    <string name="umap_err_switch_pallet">Error al convertir la bandeja de tamaño</string>
+    <string name="umap_err_tcp">Error TCP</string>
+    <string name="umap_err_tcp_not_connect">TCP no conectado</string>
+    <string name="umap_err_tcp_timeout">Tiempo de espera de solicitud TCP</string>
+    <string name="umap_err_timeout">Tiempo de espera de la tarea</string>
+    <string name="umap_err_unknow">Error desconocido</string>
+    <string name="umap_err_upgrade">Error al actualizar el mapa</string>
+    <string name="umap_err_write_u_map">Error al escribir archivo de mapa</string>
+</resources>

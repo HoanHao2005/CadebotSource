@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:paddingBottom="10dp"
+    android:layout_width="match_parent"
+    android:layout_height="58dp"
+    android:paddingHorizontal="10dp">
+    <Button
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:id="@+id/tv_map_demo_item"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</FrameLayout>

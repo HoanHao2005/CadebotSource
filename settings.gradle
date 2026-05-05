@@ -1,0 +1,3 @@
+rootProject.name = 'cadebot_demo'
+
+include 'app'

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="umap_err_canceled">Zadatak je otkazan</string>
+    <string name="umap_err_delete">Brisanje nije uspjelo</string>
+    <string name="umap_err_dispatch">Neuspjeh u rasporedu zadataka</string>
+    <string name="umap_err_file_bak">Sigurnosno kopiranje nije uspjelo</string>
+    <string name="umap_err_file_damaged">Datoteka je oštećena</string>
+    <string name="umap_err_file_no_enough_space">Nedovoljno slobodnog prostora za pohranu</string>
+    <string name="umap_err_file_not_exists">Mapa ne postoji</string>
+    <string name="umap_err_file_parse">Raščlanjivanje datoteke nije uspjelo</string>
+    <string name="umap_err_file_sys_un_mounted">Sustav datoteka nije montiran</string>
+    <string name="umap_err_file_zip">Pogreška dekompresije datoteke</string>
+    <string name="umap_err_ftp_connect_fail">FTP veza nije uspjela</string>
+    <string name="umap_err_ftp_download">FTP preuzimanje nije uspjelo</string>
+    <string name="umap_err_ftp_not_connect">FTP nije povezan</string>
+    <string name="umap_err_ftp_upload">Prijenos na FTP nije uspio</string>
+    <string name="umap_err_no_permission">Bez privilegija</string>
+    <string name="umap_err_operate_not_support">Zadatak ne podržava trenutnu operaciju</string>
+    <string name="umap_err_param">Greška parametra</string>
+    <string name="umap_err_set_map">Postavljanje karte nije uspjelo</string>
+    <string name="umap_err_switch_pallet">Pretvorba veličine ladice nije uspjela</string>
+    <string name="umap_err_tcp">TCP pogreška</string>
+    <string name="umap_err_tcp_not_connect">TCP nije povezan</string>
+    <string name="umap_err_tcp_timeout">Istek TCP zahtjeva</string>
+    <string name="umap_err_timeout">Istek zadatka</string>
+    <string name="umap_err_unknow">Nepoznata pogreška</string>
+    <string name="umap_err_upgrade">Nadogradnja karte nije uspjela</string>
+    <string name="umap_err_write_u_map">Pisanje datoteke karte nije uspjelo</string>
+</resources>

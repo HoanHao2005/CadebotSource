@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="umap_err_canceled">งานถูกยกเลิกแล้ว</string>
+    <string name="umap_err_delete">ลบไม่สำเร็จ</string>
+    <string name="umap_err_dispatch">ความล้มเหลวในการกำหนดเวลางาน</string>
+    <string name="umap_err_file_bak">การสำรองข้อมูลล้มเหลว</string>
+    <string name="umap_err_file_damaged">ไฟล์เสียหาย</string>
+    <string name="umap_err_file_no_enough_space">พื้นที่ว่างในการจัดเก็บข้อมูลไม่เพียงพอ</string>
+    <string name="umap_err_file_not_exists">ไม่มีไฟล์อยู่</string>
+    <string name="umap_err_file_parse">การแยกวิเคราะห์ไฟล์ล้มเหลว</string>
+    <string name="umap_err_file_sys_un_mounted">ไม่ได้ติดตั้งระบบไฟล์</string>
+    <string name="umap_err_file_zip">การบีบอัดไฟล์ล้มเหลว</string>
+    <string name="umap_err_ftp_connect_fail">การเชื่อมต่อ FTP ล้มเหลว</string>
+    <string name="umap_err_ftp_download">ดาวน์โหลด FTP ล้มเหลว</string>
+    <string name="umap_err_ftp_not_connect">ไม่ได้เชื่อมต่อ FTP</string>
+    <string name="umap_err_ftp_upload">การอัปโหลด FTP ล้มเหลว</string>
+    <string name="umap_err_no_permission">ไม่มีสิทธิพิเศษ</string>
+    <string name="umap_err_operate_not_support">งานไม่รองรับการดำเนินการปัจจุบัน</string>
+    <string name="umap_err_param">ข้อผิดพลาดของพารามิเตอร์</string>
+    <string name="umap_err_set_map">ไม่สามารถตั้งค่าแผนที่</string>
+    <string name="umap_err_switch_pallet">แปลงถาดขนาดล้มเหลว</string>
+    <string name="umap_err_tcp">ข้อผิดพลาด TCP</string>
+    <string name="umap_err_tcp_not_connect">ไม่ได้เชื่อมต่อ TCP</string>
+    <string name="umap_err_tcp_timeout">การร้องขอ TCP หมดเวลา</string>
+    <string name="umap_err_timeout">หมดเวลางาน</string>
+    <string name="umap_err_unknow">ข้อผิดพลาดที่ไม่รู้จัก</string>
+    <string name="umap_err_upgrade">ไม่สามารถอัปเกรดแผนที่ได้</string>
+    <string name="umap_err_write_u_map">ไม่สามารถเขียนไฟล์แผนที่</string>
+</resources>
